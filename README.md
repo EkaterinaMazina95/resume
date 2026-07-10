@@ -1,4 +1,4 @@
-# 👨‍💻 Екатерина Мазина | Data Science Junior
+# 👨‍💻 Екатерина Мазина | Data Science
 
 📍 Москва, Россия  
 📧 kat.mazina.95@gmail.com  
