@@ -4,6 +4,9 @@
 📧 kat.mazina.95@gmail.com  
 📱 [Telegram](https://t.me/Ekaterina_1995)  
 
+## Pet-projects
+
+
 ---
 
 ## 👋 Обо мне
