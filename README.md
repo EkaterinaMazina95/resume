@@ -4,7 +4,8 @@
 📧 kat.mazina.95@gmail.com  
 📱 [Telegram](https://t.me/Ekaterina_1995)  
 
-## Pet-projects
+## 🎓 Pet-projects
+[https://github.com/EkaterinaMazina95/titanic_app]
 
 
 ---
